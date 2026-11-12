@@ -37,9 +37,9 @@
     },
     {
       "client_info": {
-        "mobilesdk_app_id": "1:943516606697:android:e9d6bfd92ae8feb5d71078",
+        "mobilesdk_app_id": "1:943516606697:android:690da4aa65c29ea9d71078",
         "android_client_info": {
-          "package_name": "com.sk.dev.footballzz"
+          "package_name": "com.sk.dev.footballzzz"
         }
       },
       "oauth_client": [

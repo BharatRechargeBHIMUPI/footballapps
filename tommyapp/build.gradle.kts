@@ -6,13 +6,13 @@ plugins {
 }
 
 android {
-    namespace = "com.sk.dev.footballzz"
+    namespace = "com.sk.dev.footballzzz"
     compileSdk {
         version = release(36)
     }
 
     defaultConfig {
-        applicationId = "com.sk.dev.footballzz"
+        applicationId = "com.sk.dev.footballzzz"
         minSdk = 24
         targetSdk = 36
         versionCode = 4
