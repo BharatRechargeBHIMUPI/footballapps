@@ -7,7 +7,7 @@ plugins {
 
 android {
 
-    namespace = "com.aceapps.partnership.app26"
+    namespace = "com.aceapps.partnership.app22"
     compileSdk {
         version = release(36)
     }
@@ -17,7 +17,7 @@ android {
         }
     }
     defaultConfig {
-        applicationId = "com.aceapps.partnership.app26"
+        applicationId = "com.aceapps.partnership.app22"
         minSdk = 24
         targetSdk = 36
         versionCode = 3
