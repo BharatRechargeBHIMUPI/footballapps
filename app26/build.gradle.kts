@@ -7,7 +7,7 @@ plugins {
 
 android {
 
-    namespace = "com.aceapps.partnership.app22"
+    namespace = "com.wg.footballprediction3"
     compileSdk {
         version = release(36)
     }
@@ -17,10 +17,10 @@ android {
         }
     }
     defaultConfig {
-        applicationId = "com.aceapps.partnership.app22"
+        applicationId = "com.wg.footballprediction3"
         minSdk = 24
         targetSdk = 36
-        versionCode = 3
+        versionCode = 4
         versionName = "8.1"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
