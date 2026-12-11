@@ -6,13 +6,13 @@ plugins {
 }
 
 android {
-    namespace = "com.godswill.football"
+    namespace = "com.godswill.footballx"
     compileSdk {
         version = release(36)
     }
 
     defaultConfig {
-        applicationId = "com.godswill.football"
+        applicationId = "com.godswill.footballx"
         minSdk = 24
         targetSdk = 36
         versionCode = 4
